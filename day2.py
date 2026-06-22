@@ -42,9 +42,22 @@ print(float(f))
 print(bool(f))
 print(str(f))
 
-#xxx
+#eval function is used to convert a string to a number or a boolean value. It evaluates the string as a Python expression and returns the result.
 h="1.2"
 print(eval(h))
 print(float(h))
 print(bool(h))
 print(str(h))
+
+#when we try ro convert string to int or float , first it will remove quote from the string and it will check ,value is int 
+#if yes , it converts string to int and if value is float then it converts string to float and if value is boolean then it converts string to boolean and if value is not a number or boolean then it will give us an error because it cannot be converted to a number or boolean.
+
+
+#funtional programming
+
+print(int(float(bool("-124"))))
+
+#input funtion
+
+age=input("enter your age: ")
+print("your age is: ",age)
